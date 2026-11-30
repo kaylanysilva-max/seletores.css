@@ -88,15 +88,19 @@ input:checked + span {
 #aviso {
   color: #1d4ed8;
 }
+seleciona só os paragráfos p
 .detalhes p {
   font-style: italic;
 }
+seleciona só o último item filho dentro dee materiais
 .materiais li:last-child {
   text-decoration: underline;
 }
+seleciona elementos atividade que nãopossuem a classe destaque
 .atividade:not(.destaque) {
   border-style: dashed;
 }
+agrupa só os campos de entrada de texto e email
 input[type="text"],
 input[type="email"] {
   font-size: 16px;
